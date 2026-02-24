@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Risk Appetite + Tariff Sensitivity — Briefing</title>
+  <style>
+    :root{
+      --bg:#0b1220; --card:#111b2e; --text:#e8eefc; --muted:#b7c4e6;
+      --accent:#66a3ff; --accent2:#7fe6c6;
+      --border:rgba(255,255,255,0.08);
+    }
+    body{margin:0; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(1200px 800px at 20% 10%, #14284d 0%, var(--bg) 55%), var(--bg);
+      color:var(--text);
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px; margin:0 auto; padding:28px 18px 60px;}
+    .top{display:flex; gap:18px; align-items:flex-start; flex-wrap:wrap;}
+    .title{flex:1; min-width:300px}
+    h1{margin:0 0 8px; font-size:28px; letter-spacing:0.2px}
+    .sub{color:var(--muted); line-height:1.4}
+    .pillrow{margin-top:12px; display:flex; gap:10px; flex-wrap:wrap}
+    .pill{border:1px solid var(--border); background:rgba(255,255,255,0.04); padding:6px 10px; border-radius:999px; color:var(--muted); font-size:12px}
+
+    .grid{display:grid; grid-template-columns: 1.35fr 0.65fr; gap:16px; margin-top:18px;}
+    @media (max-width: 900px){ .grid{grid-template-columns:1fr;} }
+
+    .card{background:rgba(255,255,255,0.04); border:1px solid var(--border); border-radius:16px; overflow:hidden;}
+    .card .hd{padding:14px 16px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; gap:10px}
+    .card .hd b{font-size:14px}
+    .card .bd{padding:14px 16px; color:var(--muted); line-height:1.5}
+
+    .heroimg{width:100%; display:block; border-bottom:1px solid var(--border)}
+    .sideimg{width:100%; display:block; border-radius:12px; border:1px solid var(--border)}
+    .stack{display:flex; flex-direction:column; gap:12px;}
+
+    ul{margin:10px 0 0 18px; padding:0}
+    li{margin:6px 0}
+
+    .dl a{display:inline-block; margin-right:12px; padding:8px 10px; border-radius:10px;
+      border:1px solid var(--border); background:rgba(255,255,255,0.03);
+    }
+
+    .footer{margin-top:22px; color:var(--muted); font-size:12px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <div class="top">
+      <div class="title">
+        <h1>Risk Appetite + Tariff Sensitivity — Briefing</h1>
+        <div class="sub">
+          A quick, practical summary of (1) how global banks measure and monitor <b>credit risk appetite</b>, and
+          (2) a transparent <b>tariff shock sensitivity</b> template for <b>China / US / India / ASEAN</b> across <b>2026–2028</b>.
+        </div>
+        <div class="pillrow">
+          <div class="pill">Audience: banking / risk / macro</div>
+          <div class="pill">Horizon: 2026–2028</div>
+          <div class="pill">Outputs: ΔGDP, ΔCPI, ΔImports, ΔExports</div>
+        </div>
+      </div>
+
+      <div class="card" style="min-width:320px; max-width:420px; flex:0 1 420px;">
+        <div class="hd"><b>Audio overview (Carlos)</b><span style="color:var(--accent2); font-size:12px;">~70 sec</span></div>
+        <div class="bd">
+          <audio controls style="width:100%" src="assets/audio/overview.mp3"></audio>
+          <div class="dl" style="margin-top:10px">
+            <a href="assets/audio/overview.mp3" download>Download audio</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <img class="heroimg" src="assets/images/hero.png" alt="Risk appetite + tariffs infographic" />
+        <div class="hd"><b>1) Credit risk appetite — what banks actually measure</b></div>
+        <div class="bd">
+          <ul>
+            <li><b>Board-approved RAF/RAS</b> cascaded into measurable limits and triggers.</li>
+            <li><b>Portfolio health</b>: Cost of Risk / Expected Loss, NPL ratio & coverage, IFRS 9 stage migration & provisions.</li>
+            <li><b>Capital usage</b>: RWA growth, RWA density, CET1 impact; plus concentration limits (single-name / sector / country).</li>
+            <li><b>Governance</b>: underwriting standards + delegated authorities; dashboards, committees; traffic-light monitoring (green/amber/red).</li>
+            <li><b>Validation</b>: stress testing and ICAAP to ensure capital/liquidity remain within constraints under severe scenarios.</li>
+          </ul>
+        </div>
+
+        <div class="hd"><b>2) Tariff sensitivity — macro channels captured in the template</b></div>
+        <div class="bd">
+          <ul>
+            <li><b>Import price shock</b> = tariff rate × coverage × pass-through</li>
+            <li><b>Volume response</b> via elasticities (imports down; exports down if retaliation applies)</li>
+            <li><b>GDP & CPI</b> via reduced-form multipliers and import-CPI weights</li>
+          </ul>
+          <div class="dl" style="margin-top:12px">
+            <a href="assets/files/Tariff_Sensitivity.xlsx" download>Download Excel</a>
+            <a href="assets/files/Method_Note.docx" download>Download Method Note (DOCX)</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div class="card" style="padding:12px">
+          <img class="sideimg" src="assets/images/map.png" alt="Region exposure map" />
+          <div class="footer">China / US / India / ASEAN focus view.</div>
+        </div>
+        <div class="card" style="padding:12px">
+          <img class="sideimg" src="assets/images/committee.png" alt="Risk governance" />
+          <div class="footer">Governance + monitoring is where appetite becomes real.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      Built for quick sharing. Edit assumptions in the Excel (yellow cells) to reflect your house views on coverage, pass-through, and retaliation.
+    </div>
+
+  </div>
+</body>
+</html>
